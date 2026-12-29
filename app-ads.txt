@@ -1,2 +1,3 @@
+google.com, pub-6606164469934211, DIRECT, f08c47fec0942fa0
 google.com, pub-4628962707131944, DIRECT, f08c47fec0942fa0
 contact=mertsavas97@gmail.com
